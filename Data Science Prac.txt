@@ -1,0 +1,1052 @@
+==================================================
+EXPERIMENT NO. 1
+==================================================
+
+Aim:
+To identify different types of data and classify them into Structured, Semi-Structured, and Unstructured formats using real-world examples.
+
+Theory:
+Data is a collection of facts, figures, observations, or information that can be stored and processed by computers. Every organization collects data to make decisions.
+
+Examples: Student Records, Bank Transactions, Hospital Records, Social Media Posts, Images, Videos, Emails
+
+Since different types of data have different structures, they are classified into three categories.
+
+1. Structured Data
+- Structured data is organized in rows and columns.
+- It follows a predefined schema.
+- It can easily be stored inside databases.
+
+2. Semi-Structured Data
+- Semi-structured data does not follow tables but contains tags or key-value pairs.
+- Examples include: JSON, XML, HTML, and Email
+
+3. Unstructured Data
+- Unstructured data has no predefined format.
+- Examples: Images, Videos, Audio, PDF, Social Media Posts
+- Example: "Artificial Intelligence is transforming education."
+
+Algorithm:
+Step 1: Start
+Step 2: Prepare sample data.
+Step 3: Identify the format.
+Step 4: Check whether rows and columns exist.
+Step 5: If yes -> Structured Data.
+Step 6: Otherwise check whether tags or key-value pairs exist.
+Step 7: If yes -> Semi-Structured Data.
+Step 8: Otherwise classify as Unstructured Data.
+Step 9: Display classification.
+Step 10: Stop.
+
+Python Program:
+# Program to classify different types of data
+
+structured = {
+    "Roll No": [101, 102, 103],
+    "Name": ["Amit", "Neha", "Rahul"],
+    "Marks": [85, 91, 78]
+}
+
+semi_structured = {
+    "Student": {
+        "Name": "Amit",
+        "Age": 20,
+        "City": "Pune"
+    }
+}
+
+unstructured = "Artificial Intelligence is changing the world."
+
+print("Structured Data")
+print(structured)
+
+print("\nSemi-Structured Data")
+print(semi_structured)
+
+print("\nUnstructured Data")
+print(unstructured)
+
+Output:
+Structured Data
+{'Roll No': [101, 102, 103],
+'Name': ['Amit', 'Neha', 'Rahul'],
+'Marks': [85, 91, 78]}
+
+Semi-Structured Data
+{'Student':
+{'Name':'Amit',
+ 'Age':20,
+ 'City':'Pune'}}
+
+Unstructured Data
+Artificial Intelligence is changing the world.
+
+Conclusion:
+The experiment successfully identified and classified data into Structured, Semi-Structured, and Unstructured formats. Structured data is suitable for relational databases; semi-structured data is commonly used in web services and APIs, while unstructured data is widely used in AI and machine learning applications. Proper classification is the first step in effective data analysis.
+
+
+==================================================
+EXPERIMENT NO. 2
+==================================================
+
+Aim:
+To study various data collection methods and collect a small sample dataset for data analysis using different sources.
+
+Theory:
+- Data collection is the process of gathering information from different sources for analysis and decision-making.
+- It is the first step in the Data Science process because the quality of collected data directly affects the accuracy of results.
+- Well-organized and accurate data helps in identifying patterns, making predictions, and solving real-world problems.
+
+Data can be collected in two ways:
+
+1. Primary Data
+Primary data is collected directly by the researcher for a specific purpose.
+Examples: Surveys, Interviews, Questionnaires, Observations, Experiments
+
+2. Secondary Data
+Secondary data is collected by someone else and is reused for analysis.
+Examples: Government reports, Research papers, College records, Kaggle datasets, UC Irvine Machine Learning Repository
+
+Common Data Collection Methods:
+- Survey: Collecting information from many people using questionnaires.
+- Interview: Asking questions directly to individuals.
+- Observation: Collecting data by observing people or events.
+- Questionnaire: A set of written questions answered by participants.
+- Online Sources: Collecting data from websites, Google Forms, APIs, and databases.
+
+Algorithm:
+Step 1: Start.
+Step 2: Define the objective of data collection.
+Step 3: Select an appropriate data collection method.
+Step 4: Collect student information.
+Step 5: Store the collected data in lists.
+Step 6: Display the collected dataset.
+Step 7: Stop.
+
+Python Program:
+# Study different data collection methods and collect a small sample dataset
+
+students = [
+    ["101", "Amit", 19, "Male", 90, 22, 75],
+    ["102", "Neha", 20, "Female", 95, 24, 82],
+    ["103", "Rahul", 19, "Male", 80, 20, 70],
+    ["104", "Sneha", 20, "Female", 88, 23, 78],
+    ["105", "Rohit", 19, "Male", 92, 25, 85]
+]
+
+print("Student Dataset")
+print("-" * 85)
+print(f"{'ID':<6}{'Name':<10}{'Age':<6}{'Gender':<10}{'Attendance':<15}{'Internal':<12}{'Final':<8}")
+print("-" * 85)
+
+for student in students:
+    print(f"{student[0]:<6}{student[1]:<10}{student[2]:<6}{student[3]:<10}{student[4]:<15}{student[5]:<12}{student[6]:<8}")
+
+print("-" * 85)
+print("Total Students:", len(students))
+
+Output:
+Student Dataset
+-------------------------------------------------------------------------------------
+ID    Name      Age   Gender    Attendance     Internal    Final
+-------------------------------------------------------------------------------------
+101   Amit      19    Male      90             22          75
+102   Neha      20    Female    95             24          82
+103   Rahul     19    Male      80             20          70
+104   Sneha     20    Female    88             23          78
+105   Rohit     19    Male      92             25          85
+-------------------------------------------------------------------------------------
+Total Students: 5
+
+Conclusion:
+The experiment successfully demonstrated different data collection methods such as surveys, interviews, observations, questionnaires, and online data sources. A small student dataset was created and displayed using Python. This experiment highlights that accurate and systematic data collection is the foundation of data analysis, visualization, and machine learning. High-quality data enables reliable insights and better decision-making.
+
+
+==================================================
+EXPERIMENT NO. 3
+==================================================
+
+Aim:
+To learn how to read and explore CSV, Excel, and JSON files using Python and the Pandas library for basic data analysis.
+
+Theory:
+
+Introduction
+Data in Data Science is stored in different file formats such as CSV, Excel, and JSON. Python provides the Pandas library to read, organize, and analyze these files efficiently. Before performing data analysis, it is important to understand the structure and contents of the dataset.
+
+1. CSV (Comma-Separated Values)
+A CSV file stores data in rows and columns, where each value is separated by a comma. It is simple, lightweight, and widely used for storing tabular data.
+Example: Student records, sales reports, attendance data.
+
+2. Excel File (.xlsx)
+An Excel file stores data in worksheets and supports tables, formulas, charts, and formatting. It is commonly used in educational institutions and businesses.
+Example: Employee records, financial reports, examination results.
+
+3. JSON (JavaScript Object Notation)
+JSON stores data in key-value pairs and is mainly used for web applications, APIs, and data exchange between systems.
+Example: API responses, website data, configuration files.
+
+Pandas Library
+Pandas is a Python library used for reading, manipulating, and analyzing datasets. It stores data in a DataFrame, which is a two-dimensional table with rows and columns.
+
+Some commonly used Pandas functions are:
+Function        | Purpose
+----------------|---------------------------
+read_csv()      | Reads a CSV file
+read_excel()    | Reads an Excel file
+read_json()     | Reads a JSON file
+head()          | Displays the first five rows
+info()          | Displays dataset information
+describe()      | Displays statistical summary
+
+Algorithm:
+Step 1: Start.
+Step 2: Import the Pandas library.
+Step 3: Read the CSV file using read_csv().
+Step 4: Read the Excel file using read_excel().
+Step 5: Read the JSON file using read_json().
+Step 6: Display the datasets.
+Step 10: Stop.
+
+Python Program:
+import pandas as pd
+
+# Sample DataFrame
+data = {
+    'Name': ['Vivek', 'Amit', 'Riya', 'Sneha', 'Rahul'],
+    'Age': [22, 23, 21, 24, 25],
+    'Marks': [85, 90, 78, 92, 88]
+}
+
+df = pd.DataFrame(data)
+print("Original DataFrame:\n", df)
+
+# 1. Write DataFrame to CSV
+df.to_csv("students.csv", index=False)
+print("\nData written to students.csv")
+
+# 2. Read DataFrame from CSV
+csv_df = pd.read_csv("students.csv")
+print("\nData read from CSV:\n", csv_df)
+
+# 3. Write DataFrame to Excel
+df.to_excel("students.xlsx", sheet_name="Sheet1", index=False)
+print("\nData written to students.xlsx")
+
+# 4. Read DataFrame from Excel
+excel_df = pd.read_excel("students.xlsx", sheet_name="Sheet1")
+print("\nData read from Excel:\n", excel_df)
+
+# 5. Write DataFrame to JSON
+df.to_json("students.json", orient="records", indent=4)
+print("\nData written to students.json")
+
+# 6. Read DataFrame from JSON
+json_df = pd.read_json("students.json")
+print("\nData read from JSON:\n", json_df)
+
+Output:
+Original DataFrame:
+    Name  Age  Marks
+0  Vivek   22     85
+1   Amit   23     90
+2   Riya   21     78
+3  Sneha   24     92
+4  Rahul   25     88
+
+Data written to students.csv
+
+Data read from CSV:
+    Name  Age  Marks
+0  Vivek   22     85
+1   Amit   23     90
+2   Riya   21     78
+3  Sneha   24     92
+4  Rahul   25     88
+
+Data written to students.xlsx
+
+Data read from Excel:
+    Name  Age  Marks
+0  Vivek   22     85
+1   Amit   23     90
+2   Riya   21     78
+3  Sneha   24     92
+4  Rahul   25     88
+
+Data written to students.json
+
+Data read from JSON:
+    Name  Age  Marks
+0  Vivek   22     85
+1   Amit   23     90
+2   Riya   21     78
+3  Sneha   24     92
+4  Rahul   25     88
+
+Conclusion:
+The experiment successfully demonstrated how to read and explore CSV, Excel, and JSON files using Python with the help of the Pandas library. The datasets were loaded into DataFrames and explored using functions such as head(), info(), describe(), shape, and columns. The experiment also highlighted the differences between CSV, Excel, and JSON file formats and their applications in data storage and exchange. Understanding how to import and examine data is an essential first step in the data analysis process, as it helps identify the structure, data types, and basic statistical properties of a dataset before performing data cleaning, visualization, or machine learning tasks.
+
+
+==================================================
+EXPERIMENT NO. 4
+==================================================
+
+Aim:
+To learn how to create, execute, and manage Python notebooks using Jupyter Notebook/Google Colab.
+
+Theory:
+Jupyter Notebook and Google Colab are interactive environments used to write and execute Python programs.
+
+A notebook contains:
+- Code Cell: Used to write and execute Python code.
+- Markdown/Text Cell: Used to write headings and explanations.
+- Output: Displays the result of executed code.
+
+Notebook files are saved with the .ipynb extension.
+
+Creating a New Notebook
+
+In Jupyter Notebook
+The general procedure is:
+1. Open Jupyter Notebook.
+2. Open the Jupyter interface.
+3. Navigate to the required folder.
+4. Select New.
+5. Select Python 3 or the available Python kernel.
+6. A new notebook is created.
+7. Enter the required Python code.
+
+In Google Colab
+The general procedure is:
+1. Open Google Colab.
+2. Sign in with a Google account if required.
+3. Create a new notebook.
+4. Enter Python code in a code cell.
+5. Run the cell.
+6. Add Markdown cells for documentation.
+
+Kernel
+- The kernel is the computational engine that executes the code written in a notebook.
+- For Python notebooks, the Python kernel executes Python statements and produces the output.
+
+Restarting the Kernel
+- Sometimes a program may contain unwanted variables or a previous execution state.
+- Restarting the kernel clears the current execution state.
+- After restarting, variables created earlier are no longer available until their cells are executed again.
+
+Perform:
+1. Create a notebook containing at least 3 Markdown cells and 5 Code cells.
+2. Save the notebook with the name Experiment_04.ipynb.
+
+Note: A single Python program can be written and executed either in one cell or divided into multiple cells in Jupyter Notebook or Google Colab. Both approaches produce the same result.
+
+Comparison: Jupyter Notebook and Google Colab
+
+Feature        | Jupyter Notebook                    | Google Colab
+---------------|-------------------------------------|---------------------------------------------
+Platform       | Local/desktop-based                 | Cloud-based
+Installation   | Usually requires installation       | No installation required
+Internet       | Not required after installation     | Required
+Access         | From the local computer             | Through a web browser
+Storage        | Local computer                      | Google Drive
+Python         | Installed locally                   | Available by default
+Libraries      | Installed manually when required    | Many libraries pre-installed
+GPU/TPU        | Depends on local hardware           | Cloud GPU/TPU options available
+Sharing        | File sharing required               | Easy sharing through Google
+Collaboration  | Limited                             | Supports collaborative editing
+File Format    | .ipynb                              | .ipynb
+Best For       | Local development and offline work  | Cloud-based Data Science and collaboration
+
+Conclusion:
+The experiment successfully demonstrated the creation and execution of Python notebooks using Jupyter Notebook and Google Colab.
+
+
+==================================================
+EXPERIMENT NO. 5
+==================================================
+
+Aim:
+To write and execute basic Python program using lists, dictionaries, loops, and functions for simple data handling and processing.
+
+Theory:
+Python provides several built-in programming concepts that are useful for storing and processing data.
+
+1. Lists
+A list is an ordered and mutable collection of elements. Lists are written using square brackets [] and can store multiple values.
+Example:
+marks = [85, 90, 78, 92]
+
+2. Dictionaries
+A dictionary stores data in key-value pairs. It is written using curly brackets {} and is useful for representing structured records.
+Example:
+student = {"Name": "Amit", "Marks": 85}
+
+3. Loops
+Loops are used to execute a block of code repeatedly. Python mainly provides for and while loops.
+Example:
+for mark in marks:
+    print(mark)
+
+4. Functions
+A function is a reusable block of code that performs a specific task. It is defined using the def keyword.
+Example:
+def add(a, b):
+    return a + b
+
+These concepts are fundamental for data handling, processing, and analysis in Python and are widely used in Data Science.
+
+Algorithm:
+1. Start the program.
+2. Create a list containing student names and marks.
+3. Display the list elements using a loop.
+4. Create a dictionary containing student information.
+5. Access and display dictionary values.
+6. Define a function to calculate the average marks.
+7. Pass the marks list to the function.
+8. Calculate and display the average.
+9. Stop the program.
+
+Program:
+# Basic Python program using lists, dictionaries, loops, and functions
+
+# 1. Creating a list
+students = ["Amit", "Neha", "Rahul", "Sneha", "Rohit"]
+
+print("Student Names:")
+for student in students:
+    print(student)
+
+# 2. Creating a list of marks
+marks = [85, 92, 78, 88, 95]
+
+print("\nStudent Marks:")
+for mark in marks:
+    print(mark)
+
+# 3. Creating a dictionary
+student = {
+    "RollNo": 101,
+    "Name": "Amit",
+    "Course": "BCA",
+    "Marks": 85
+}
+
+print("\nStudent Details:")
+print(student)
+
+# 4. Accessing dictionary values
+print("\nStudent Name:", student["Name"])
+print("Student Marks:", student["Marks"])
+
+# 5. Creating a function
+def calculate_average(values):
+    total = 0
+    for value in values:
+        total = total + value
+    average = total / len(values)
+    return average
+
+# 6. Calling the function
+average_marks = calculate_average(marks)
+print("\nAverage Marks:", average_marks)
+
+Output:
+Student Names:
+Amit
+Neha
+Rahul
+Sneha
+Rohit
+
+Student Marks:
+85
+92
+78
+88
+95
+
+Student Details:
+{'RollNo': 101, 'Name': 'Amit', 'Course': 'BCA', 'Marks': 85}
+
+Student Name: Amit
+Student Marks: 85
+
+Average Marks: 87.6
+
+Conclusion:
+The experiment successfully demonstrated basic Python programming using lists, dictionaries, loops, and functions. Lists were used to store multiple values, dictionaries were used to represent structured information, loops were used for repeated processing, and functions were used to perform reusable calculations. These concepts provide a basic foundation for further Data Science programming.
+
+
+==================================================
+EXPERIMENT NO. 6
+==================================================
+
+Aim:
+To calculate the Mean, Median, and Mode of a given dataset using Python and understand their use as measures of central tendency.
+
+Theory:
+Measures of central tendency are statistical methods used to find a central or typical value in a dataset.
+
+The three commonly used measures are:
+1. Mean: Mean is the average of all values.
+2. Median: Median is the middle value of a dataset after arranging the values in ascending or descending order.
+3. Mode: Mode is the value that occurs most frequently in a dataset.
+
+Algorithm:
+1. Start the program.
+2. Create a dataset.
+3. Calculate the sum of all observations.
+4. Calculate the number of observations.
+5. Calculate the mean.
+6. Arrange the data in ascending order.
+7. Find the median.
+8. Count the frequency of each value.
+9. Find the most frequently occurring value as the mode.
+10. Display Mean, Median, and Mode.
+11. Stop.
+
+Program:
+# Calculation of Mean, Median and Mode
+from statistics import mean, median, mode
+
+# Given dataset
+data = [10, 20, 20, 30, 30, 30, 40, 50, 60]
+
+# Calculate Mean
+mean_value = mean(data)
+
+# Calculate Median
+median_value = median(data)
+
+# Calculate Mode
+mode_value = mode(data)
+
+# Display results
+print("Dataset:", data)
+print("Mean:", mean_value)
+print("Median:", median_value)
+print("Mode:", mode_value)
+
+Output:
+Dataset: [10, 20, 20, 30, 30, 30, 40, 50, 60]
+Mean: 32.22222222222222
+Median: 30
+Mode: 30
+
+Conclusion:
+The experiment successfully calculated the Mean, Median, and Mode of a given dataset using Python. It was observed that each measure provides different information about the center of the data. Mean is useful for finding the average, median is useful when extreme values are present, and mode is useful for identifying the most frequently occurring value.
+
+
+==================================================
+EXPERIMENT NO. 7
+==================================================
+
+Aim:
+To calculate the Range, Variance, and Standard Deviation of a given sample dataset using Python.
+
+Theory:
+- Measures of dispersion show how much the data values vary or spread around the central value.
+
+1. Range: Range is the difference between the largest and smallest values.
+   Range = Maximum - Minimum
+
+2. Variance: Variance measures how far the values are spread from the mean.
+   For sample data:
+   s^2 = sum((x - x_bar)^2) / (n - 1)
+   where:
+   - x = individual value
+   - x_bar = sample mean
+   - n = number of observations
+
+3. Standard Deviation: Standard deviation is the square root of variance.
+   s = sqrt(s^2)
+
+- A small standard deviation means the values are close to the mean, while a large standard deviation means the values are more spread out.
+
+Algorithm:
+1. Start the program.
+2. Create a sample dataset.
+3. Find the maximum and minimum values.
+4. Calculate the range.
+5. Calculate the sample variance.
+6. Calculate the sample standard deviation.
+7. Display all results.
+8. Stop.
+
+Program:
+# Calculate Range, Variance and Standard Deviation
+import statistics
+
+# Sample dataset
+data = [10, 12, 15, 18, 20]
+
+# Calculate Range
+data_range = max(data) - min(data)
+
+# Calculate Sample Variance
+variance = statistics.variance(data)
+
+# Calculate Sample Standard Deviation
+standard_deviation = statistics.stdev(data)
+
+# Display results
+print("Sample Data:", data)
+print("Range:", data_range)
+print("Sample Variance:", variance)
+print("Sample Standard Deviation:", standard_deviation)
+
+Output:
+Sample Data: [10, 12, 15, 18, 20]
+Range: 10
+Sample Variance: 17
+Sample Standard Deviation: 4.123105625617661
+
+Conclusion:
+The experiment successfully calculated the Range, Sample Variance, and Sample Standard Deviation using Python. These measures help understand the spread and variability of data and are important in statistical analysis and Data Science.
+
+
+==================================================
+EXPERIMENT NO. 8
+==================================================
+
+Aim:
+To study and implement data visualization using Matplotlib (line, bar, histogram, scatter, pie chart & box plot).
+
+Theory:
+- Matplotlib is a widely used Python library for 2D and 3D plotting.
+- It provides flexibility to customize plots with labels, titles, legends, and styles.
+
+Common Functions in Matplotlib:
+- plt.plot()    -> Line plot
+- plt.bar()     -> Bar chart
+- plt.hist()    -> Histogram
+- plt.scatter() -> Scatter plot
+- plt.pie()     -> Pie chart
+- plt.boxplot() -> Box plot
+- plt.xlabel(), plt.ylabel(), plt.title(), plt.legend() -> Annotations
+
+Program:
+import matplotlib.pyplot as plt
+import numpy as np
+
+# -----------------------------
+# Sample Data
+# -----------------------------
+
+# Line & Bar Data
+months = ['Jan', 'Feb', 'Mar', 'Apr']
+sales = [25000, 30000, 20000, 40000]
+
+# Histogram Data
+ages = [22, 25, 30, 35, 40, 22, 25, 27, 30, 33, 35, 37, 40, 42, 45]
+
+# Pie Chart Data
+market_share = [40, 25, 20, 15]
+companies = ['A', 'B', 'C', 'D']
+
+# Box Plot Data
+salaries = [30000, 35000, 40000, 45000, 50000, 55000, 60000, 30000, 70000]
+
+# Scatter Plot Data
+height = [150, 155, 160, 165, 170, 175, 180]
+weight = [50, 55, 60, 65, 70, 75, 80]
+
+# -----------------------------
+# Creating Subplots
+# -----------------------------
+plt.figure(figsize=(14, 10))
+
+# 1. Line Plot
+plt.subplot(2, 3, 1)
+plt.plot(months, sales, marker='o')
+plt.title("Line Plot - Monthly Sales")
+
+# 2. Bar Plot
+plt.subplot(2, 3, 2)
+plt.bar(months, sales)
+plt.title("Bar Plot - Sales Comparison")
+
+# 3. Histogram
+plt.subplot(2, 3, 3)
+plt.hist(ages, bins=5)
+plt.title("Histogram - Age Distribution")
+
+# 4. Pie Chart
+plt.subplot(2, 3, 4)
+plt.pie(market_share, labels=companies, autopct='%1.1f%%')
+plt.title("Pie Chart - Market Share")
+
+# 5. Box Plot
+plt.subplot(2, 3, 5)
+plt.boxplot(salaries)
+plt.title("Box Plot - Salary Distribution")
+
+# 6. Scatter Plot
+plt.subplot(2, 3, 6)
+plt.scatter(height, weight)
+plt.title("Scatter Plot - Height vs Weight")
+
+plt.tight_layout()
+plt.show()
+
+Output:
+[Graph image: 2x3 figure with Line Plot (Monthly Sales), Bar Plot (Sales Comparison), Histogram (Age Distribution), Pie Chart (Market Share), Box Plot (Salary Distribution), Scatter Plot (Height vs Weight). Images cannot be included in a .txt file - see the original PDF.]
+
+Conclusion:
+- Matplotlib provides highly customizable basic visualizations.
+- It is flexible but requires more coding compared to high-level libraries like Seaborn.
+
+
+==================================================
+EXPERIMENT NO. 9
+==================================================
+
+Aim:
+To study and implement data visualization using Seaborn (line plot, bar plot, histogram, scatter plot, pie chart, box plot and heatmap).
+
+Theory:
+- Seaborn is a Python library used for statistical data visualization. It is built on top of Matplotlib and provides simple, attractive and informative graphs with less coding.
+- Seaborn is useful for understanding patterns, trends, distributions, relationships and comparisons in datasets.
+
+Advantages of Seaborn:
+- Provides attractive default visualization styles.
+- Requires less code for creating statistical graphs.
+- Supports different types of plots.
+- Works well with Pandas DataFrames.
+- Makes it easy to visualize relationships and distributions.
+- Provides useful features such as color palettes, themes and annotations.
+
+Seaborn Functions:
+Function            | Purpose
+--------------------|-----------------------
+sns.lineplot()      | Line plot
+sns.barplot()       | Bar chart
+sns.histplot()      | Histogram
+sns.scatterplot()   | Scatter plot
+sns.boxplot()       | Box plot
+sns.heatmap()       | Heatmap
+sns.set_theme()     | Set visualization theme
+
+Note: Seaborn does not provide a dedicated function for a pie chart. Therefore, plt.pie() from Matplotlib is used for creating the pie chart.
+
+Program:
+import matplotlib.pyplot as plt
+import seaborn as sns
+import pandas as pd
+
+# ------------------------------------------------
+# Set Seaborn Theme
+# ------------------------------------------------
+sns.set_theme(style="whitegrid")
+
+# ------------------------------------------------
+# Sample Data
+# ------------------------------------------------
+
+# Line Plot and Bar Plot Data
+months = ['Jan', 'Feb', 'Mar', 'Apr']
+sales = [25000, 30000, 20000, 40000]
+
+# Histogram Data
+ages = [22, 25, 30, 35, 40, 22, 25, 27,
+        30, 33, 35, 37, 40, 42, 45]
+
+# Pie Chart Data
+market_share = [40, 25, 20, 15]
+companies = ['A', 'B', 'C', 'D']
+
+# Box Plot Data
+salaries = [30000, 35000, 40000, 45000, 50000,
+            55000, 60000, 30000, 70000]
+
+# Scatter Plot Data
+height = [150, 155, 160, 165, 170, 175, 180]
+weight = [50, 55, 60, 65, 70, 75, 80]
+
+# ------------------------------------------------
+# Heatmap Data
+# ------------------------------------------------
+heatmap_data = pd.DataFrame({
+    'Python': [85, 90, 78, 92],
+    'Java': [75, 80, 70, 85],
+    'SQL': [90, 88, 82, 95],
+    'ML': [80, 85, 75, 90]
+}, index=['Student 1', 'Student 2',
+          'Student 3', 'Student 4'])
+
+# ------------------------------------------------
+# Create Figure
+# ------------------------------------------------
+plt.figure(figsize=(15, 12))
+
+# ------------------------------------------------
+# 1. Line Plot
+# ------------------------------------------------
+plt.subplot(3, 3, 1)
+sns.lineplot(
+    x=months,
+    y=sales,
+    marker='o'
+)
+plt.title("Line Plot - Monthly Sales")
+plt.xlabel("Month")
+plt.ylabel("Sales")
+
+# ------------------------------------------------
+# 2. Bar Plot
+# ------------------------------------------------
+plt.subplot(3, 3, 2)
+sns.barplot(
+    x=months,
+    y=sales
+)
+plt.title("Bar Plot - Sales Comparison")
+plt.xlabel("Month")
+plt.ylabel("Sales")
+
+# ------------------------------------------------
+# 3. Histogram
+# ------------------------------------------------
+plt.subplot(3, 3, 3)
+sns.histplot(
+    ages,
+    bins=5,
+    kde=True
+)
+plt.title("Histogram - Age Distribution")
+plt.xlabel("Age")
+plt.ylabel("Frequency")
+
+# ------------------------------------------------
+# 4. Pie Chart
+# ------------------------------------------------
+plt.subplot(3, 3, 4)
+plt.pie(
+    market_share,
+    labels=companies,
+    autopct='%1.1f%%'
+)
+plt.title("Pie Chart - Market Share")
+
+# ------------------------------------------------
+# 5. Box Plot
+# ------------------------------------------------
+plt.subplot(3, 3, 5)
+sns.boxplot(
+    y=salaries
+)
+plt.title("Box Plot - Salary Distribution")
+plt.ylabel("Salary")
+
+# ------------------------------------------------
+# 6. Scatter Plot
+# ------------------------------------------------
+plt.subplot(3, 3, 6)
+sns.scatterplot(
+    x=height,
+    y=weight,
+    s=100
+)
+plt.title("Scatter Plot - Height vs Weight")
+plt.xlabel("Height (cm)")
+plt.ylabel("Weight (kg)")
+
+# ------------------------------------------------
+# 7. Heatmap
+# ------------------------------------------------
+plt.subplot(3, 3, 7)
+sns.heatmap(
+    heatmap_data,
+    annot=True,
+    fmt="d",
+    cmap="YlGnBu"
+)
+plt.title("Heatmap - Student Performance")
+plt.xlabel("Subjects")
+plt.ylabel("Students")
+
+# ------------------------------------------------
+# Adjust Layout and Display
+# ------------------------------------------------
+plt.tight_layout()
+plt.show()
+
+Output:
+[Graph image: 3x3 figure with Line Plot, Bar Plot, Histogram (with KDE), Pie Chart, Box Plot, Scatter Plot, and Heatmap (Student Performance). Images cannot be included in a .txt file - see the original PDF.]
+
+Conclusion:
+Seaborn provides a simple and powerful approach to statistical data visualization in Python. Line plots, bar plots, histograms, scatter plots, box plots and heatmaps can be created easily using Seaborn functions. A pie chart can be created using Matplotlib along with Seaborn. These visualizations make complex numerical data easier to understand and analyze.
+
+
+==================================================
+EXPERIMENT NO. 10
+==================================================
+
+Aim:
+To study and implement advanced data visualization using Matplotlib and Seaborn.
+
+Theory:
+- Matplotlib and Seaborn are popular Python libraries used for data visualization.
+- Matplotlib provides complete control over figures, axes, labels and layouts, whereas Seaborn provides high-level statistical plots with attractive and informative visualizations.
+- In this experiment, multiple visualizations are displayed in a single figure using subplots.
+
+Visualizations Used:
+1. Count Plot
+2. Violin Plot
+3. Regression Plot
+4. Pairwise-style Scatter Plot
+5. Correlation Heatmap
+6. Study Hours vs Marks Plot
+
+Common Functions:
+Function            | Purpose
+--------------------|-------------------------------------------
+sns.countplot()     | Shows frequency of categories
+sns.violinplot()    | Shows data distribution
+sns.regplot()       | Shows relationship and regression line
+sns.scatterplot()   | Shows relationship between two variables
+sns.heatmap()       | Shows correlation using colors
+plt.subplot()       | Creates multiple plots in one figure
+plt.tight_layout()  | Adjusts subplot spacing
+
+Program:
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+# -----------------------------------------
+# Set Seaborn Theme
+# -----------------------------------------
+sns.set_theme(style="whitegrid")
+
+# -----------------------------------------
+# Create Student Dataset
+# -----------------------------------------
+data = {
+    'Gender': [
+        'Male', 'Female', 'Male', 'Female',
+        'Male', 'Female', 'Male', 'Female',
+        'Male', 'Female', 'Male', 'Female'
+    ],
+    'Study_Hours': [
+        2, 4, 3, 5, 2, 6,
+        4, 7, 3, 5, 6, 8
+    ],
+    'Attendance': [
+        65, 75, 70, 85, 60, 90,
+        80, 95, 72, 88, 91, 96
+    ],
+    'Marks': [
+        55, 68, 60, 78, 52, 85,
+        72, 92, 65, 80, 88, 95
+    ]
+}
+
+df = pd.DataFrame(data)
+
+# -----------------------------------------
+# Create Figure
+# -----------------------------------------
+plt.figure(figsize=(15, 10))
+
+# -----------------------------------------
+# 1. Count Plot
+# -----------------------------------------
+plt.subplot(2, 3, 1)
+sns.countplot(
+    x='Gender',
+    data=df
+)
+plt.title("Count Plot - Students by Gender")
+plt.xlabel("Gender")
+plt.ylabel("Number of Students")
+
+# -----------------------------------------
+# 2. Violin Plot
+# -----------------------------------------
+plt.subplot(2, 3, 2)
+sns.violinplot(
+    x='Gender',
+    y='Marks',
+    data=df
+)
+plt.title("Violin Plot - Marks Distribution")
+plt.xlabel("Gender")
+plt.ylabel("Marks")
+
+# -----------------------------------------
+# 3. Regression Plot
+# -----------------------------------------
+plt.subplot(2, 3, 3)
+sns.regplot(
+    x='Study_Hours',
+    y='Marks',
+    data=df
+)
+plt.title("Regression Plot - Study Hours vs Marks")
+plt.xlabel("Study Hours")
+plt.ylabel("Marks")
+
+# -----------------------------------------
+# 4. Scatter Plot
+# -----------------------------------------
+plt.subplot(2, 3, 4)
+sns.scatterplot(
+    x='Attendance',
+    y='Marks',
+    hue='Gender',
+    data=df,
+    s=100
+)
+plt.title("Scatter Plot - Attendance vs Marks")
+plt.xlabel("Attendance (%)")
+plt.ylabel("Marks")
+plt.legend(title="Gender")
+
+# -----------------------------------------
+# 5. Correlation Heatmap
+# -----------------------------------------
+plt.subplot(2, 3, 5)
+correlation = df[
+    ['Study_Hours', 'Attendance', 'Marks']
+].corr()
+sns.heatmap(
+    correlation,
+    annot=True,
+    fmt=".2f",
+    cmap="coolwarm"
+)
+plt.title("Heatmap - Correlation")
+
+# -----------------------------------------
+# 6. Matplotlib Line Plot
+# -----------------------------------------
+plt.subplot(2, 3, 6)
+plt.plot(
+    df['Study_Hours'],
+    df['Marks'],
+    marker='o',
+    label='Marks'
+)
+plt.title("Line Plot - Study Hours vs Marks")
+plt.xlabel("Study Hours")
+plt.ylabel("Marks")
+plt.legend()
+plt.grid(True)
+
+# -----------------------------------------
+# Adjust Layout
+# -----------------------------------------
+plt.tight_layout()
+
+# -----------------------------------------
+# Display Figure
+# -----------------------------------------
+plt.show()
+
+Output:
+[Graph image: 2x3 figure with Count Plot, Violin Plot, Regression Plot, Scatter Plot, Correlation Heatmap, and Line Plot. Images cannot be included in a .txt file - see the original PDF.]
+
+Conclusion:
+Matplotlib and Seaborn can be effectively combined for data visualization. Seaborn provides statistical visualizations such as count plots, violin plots, regression plots, scatter plots and heatmaps, while Matplotlib provides flexibility for customization and subplot management. Using plt.subplot() allows multiple visualizations to be presented together, making data analysis and comparison easier.
